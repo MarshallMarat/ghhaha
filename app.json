@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "MetaMorph",
+    "slug": "metamorph",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "metamorph",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "extra": {
+      "googleWebClientId": "338046705614-ll8rqgii6fruc7so7uqcu67jfvb4gi4u.apps.googleusercontent.com",
+      "googleAndroidClientId": "338046705614-6brlgik5vi0vkc2kmvmjuc5j975h30vg.apps.googleusercontent.com"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.metamorph.app"
+    },
+    "android": {
+      "package": "com.metamorph.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#1a1a2e"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
